@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Acessível</title>
+   
+</head>
+
+<body>
+
+<a class="skip-link" href="#conteudo">
+    Pular para o conteúdo principal
+</a>
+
+<header>
+    <h1>Biblioteca Acessível</h1>
+    <p>Descubra livros incríveis para todos os leitores.</p>
+</header>
+
+<nav aria-label="Menu principal">
+    <ul>
+        <li><a href="#livros">Livros</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+</nav>
+
+<main id="conteudo">
+
+<section id="livros">
+    <h2>Livros em destaque</h2>
+
+    <article>
+        <h3>Dom Casmurro</h3>
+
+        <img
+            src="https://via.placeholder.com/180x260"
+            alt="Capa ilustrativa do livro Dom Casmurro">
+
+        <p>
+            Romance clássico de Machado de Assis que explora memória,
+            amor e ciúmes através da narrativa de Bentinho.
+        </p>
+
+        <button aria-label="Saiba mais sobre Dom Casmurro">
+            Saiba mais
+        </button>
+    </article>
+
+    <article>
+        <h3>O Pequeno Príncipe</h3>
+
+        <img
+            src="https://via.placeholder.com/180x260"
+            alt="Capa ilustrativa do livro O Pequeno Príncipe">
+
+        <p>
+            Uma obra que encanta leitores de todas as idades com
+            reflexões sobre amizade, amor e imaginação.
+        </p>
+
+        <button aria-label="Saiba mais sobre O Pequeno Príncipe">
+            Saiba mais
+        </button>
+    </article>
+
+</section>
+
+<section id="sobre">
+    <h2>Sobre o site</h2>
+
+    <p>
+        Este exemplo foi desenvolvido seguindo princípios básicos de
+        acessibilidade, incluindo HTML semântico, contraste adequado,
+        navegação por teclado, textos alternativos em imagens e uso de
+        atributos ARIA quando necessário.
+    </p>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+
+    <form>
+
+        <label for="nome">Nome</label><br>
+        <input
+            type="text"
+            id="nome"
+            name="nome"
+            required>
+
+        <br><br>
+
+        <label for="email">E-mail</label><br>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            required>
+
+        <br><br>
+
+        <label for="mensagem">Mensagem</label><br>
+        <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="5"></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Biblioteca Acessível. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
